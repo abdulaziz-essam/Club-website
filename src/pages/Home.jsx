@@ -140,6 +140,43 @@ export default function Home() {
         </button>
       )}
 
+      {/* Explore City button — always visible after intro */}
+      {!intro && (
+        <button
+          onClick={() => navigate('/')}
+          style={{
+            position: 'fixed',
+            bottom: 24,
+            right: 40,
+            zIndex: 200,
+            padding: '9px 24px',
+            fontFamily: "'Russo One', sans-serif",
+            fontSize: 10,
+            letterSpacing: '0.22em',
+            textTransform: 'uppercase',
+            color: 'rgba(255,255,255,0.7)',
+            background: 'rgba(0,0,0,0.4)',
+            border: '1px solid rgba(206,17,38,0.4)',
+            borderRadius: 2,
+            cursor: 'pointer',
+            backdropFilter: 'blur(8px)',
+            transition: 'color 0.25s, border-color 0.25s, box-shadow 0.25s',
+          }}
+          onMouseEnter={e => {
+            e.currentTarget.style.color = '#fff'
+            e.currentTarget.style.borderColor = 'rgba(206,17,38,0.9)'
+            e.currentTarget.style.boxShadow = '0 0 20px rgba(206,17,38,0.3)'
+          }}
+          onMouseLeave={e => {
+            e.currentTarget.style.color = 'rgba(255,255,255,0.7)'
+            e.currentTarget.style.borderColor = 'rgba(206,17,38,0.4)'
+            e.currentTarget.style.boxShadow = 'none'
+          }}
+        >
+          Explore City →
+        </button>
+      )}
+
       {!intro && focusedIndex === null && (
         <div className="fixed bottom-6 left-1/2 -translate-x-1/2 text-[9px] tracking-[0.45em] uppercase text-white/20 pointer-events-none">
           Move mouse to tilt · Click to enter

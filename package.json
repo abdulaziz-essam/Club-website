@@ -12,6 +12,8 @@
   "dependencies": {
     "@react-three/drei": "^10.7.7",
     "@react-three/fiber": "^9.6.1",
+    "@splinetool/react-spline": "^4.2.0",
+    "@splinetool/runtime": "^2.0.151",
     "@tailwindcss/vite": "^4.3.3",
     "@types/three": "^0.185.1",
     "gsap": "^3.15.0",

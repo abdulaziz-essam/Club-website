@@ -1,4 +1,4 @@
-export default function Navbar() {
+export default function Navbar({ hint = 'Hover & Click to Explore' }) {
   return (
     <nav
       className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-10 py-5 pointer-events-none"
@@ -38,7 +38,7 @@ export default function Navbar() {
         className="text-[10px] tracking-[0.28em] uppercase"
         style={{ color: 'rgba(255,255,255,0.22)', fontFamily: "'DM Sans', sans-serif" }}
       >
-        Hover &amp; Click to Explore
+        {hint}
       </div>
     </nav>
   )

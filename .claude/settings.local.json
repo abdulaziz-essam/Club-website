@@ -1,7 +1,17 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npm run *)"
+      "Bash(npm run *)",
+      "WebSearch",
+      "Bash(curl -sI \"https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Models/main/2.0/VC/glTF-Binary/VC.glb\")",
+      "WebFetch(domain:x.com)",
+      "WebFetch(domain:spline.design)",
+      "WebFetch(domain:viewer-embed.framer.website)",
+      "WebFetch(domain:charliegerard.dev)",
+      "WebFetch(domain:docs.spline.design)",
+      "WebFetch(domain:designcode.io)",
+      "WebFetch(domain:viewer.spline.design)",
+      "Bash(npm install *)"
     ]
   }
 }
