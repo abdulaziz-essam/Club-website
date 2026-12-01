@@ -1,0 +1,159 @@
+/* Hall of History — paper craft */
+
+.ph-root {
+  --paper: #f4ead9;
+  --cream: #fbf6ec;
+  --ink: #2b1a1c;
+  --red: #c8102e;
+  --red-dark: #8f0b20;
+  --shadow: rgba(60, 30, 15, 0.28);
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: var(--paper);
+  color: var(--ink);
+  overflow: hidden;
+}
+
+/* paper pieces get real drop shadows (filter, so the global no-glow rule doesn't touch them) */
+.ph-cut { filter: drop-shadow(0 -2px 3px var(--shadow)) drop-shadow(0 4px 5px var(--shadow)); }
+
+/* ── backdrop ─────────────────────────────────────── */
+.ph-backdrop { position: absolute; inset: 0; z-index: 0; }
+.ph-backdrop svg { width: 100%; height: 100%; display: block; }
+.ph-layer {
+  transform: translate(calc(var(--mx, 0) * var(--depth) * -2px), calc(var(--my, 0) * var(--depth) * -1px));
+  transition: transform 0.25s ease-out;
+}
+.ph-cloud { animation: phDrift 38s ease-in-out infinite alternate; }
+.ph-cloud--b { animation-duration: 46s; animation-delay: -12s; }
+.ph-cloud--c { animation-duration: 52s; animation-delay: -30s; }
+@keyframes phDrift { to { transform: translateX(120px); } }
+.ph-grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.35;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.35 0 0 0 0 0.25 0 0 0 0.35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+}
+
+.ph-canvas { position: absolute !important; inset: 0; z-index: 1; }
+
+/* ── header ribbon ────────────────────────────────── */
+.ph-header {
+  position: absolute;
+  top: 18px;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+.ph-kicker {
+  margin: 0 0 6px;
+  padding: 3px 14px;
+  font: 16px 'Caveat', cursive;
+  color: var(--ink);
+  background: var(--cream);
+  transform: rotate(-1.5deg);
+  filter: drop-shadow(0 2px 2px var(--shadow));
+}
+.ph-ribbon {
+  position: relative;
+  margin: 0;
+  padding: 10px 70px 12px;
+  font: clamp(22px, 2.6vw, 36px) 'Permanent Marker', cursive;
+  letter-spacing: 0.06em;
+  color: var(--cream);
+  background: var(--red);
+  clip-path: polygon(0 0, 100% 0, 96% 50%, 100% 100%, 0 100%, 4% 50%);
+  filter: drop-shadow(0 3px 0 var(--red-dark)) drop-shadow(0 8px 8px var(--shadow));
+}
+
+/* ── shared paper buttons ─────────────────────────── */
+.ph-root button {
+  border: 0;
+  font-family: 'Patrick Hand', cursive;
+  color: var(--ink);
+  transition: transform 0.18s ease, filter 0.18s ease;
+}
+.ph-root button:focus-visible { outline: 3px dashed var(--red); outline-offset: 4px; }
+
+.ph-back {
+  position: absolute;
+  top: 22px;
+  left: 22px;
+  z-index: 40;
+  padding: 8px 18px 8px 28px;
+  font-size: 18px;
+  background: var(--cream);
+  clip-path: polygon(14px 0, 100% 0, 100% 100%, 14px 100%, 0 50%);
+  filter: drop-shadow(0 3px 3px var(--shadow));
+  transform: rotate(-2deg);
+}
+.ph-back:hover { transform: rotate(-4deg) translateY(-2px); }
+
+.ph-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 25;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  font-size: 38px;
+  line-height: 1;
+  background: var(--cream);
+  color: var(--red) !important;
+  filter: drop-shadow(0 4px 0 #dccbaf) drop-shadow(0 8px 10px var(--shadow));
+  transform: translateY(-50%);
+}
+.ph-arrow--left { left: 26px; }
+.ph-arrow--right { right: 26px; }
+.ph-arrow:hover:not(:disabled) { transform: translateY(calc(-50% - 3px)) rotate(-6deg); }
+.ph-arrow:disabled { opacity: 0.35; }
+
+/* ── footer ───────────────────────────────────────── */
+.ph-footer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 18px;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  pointer-events: none;
+}
+.ph-era {
+  padding: 6px 22px;
+  font: 20px 'Permanent Marker', cursive;
+  color: var(--cream);
+  background: var(--accent, var(--red));
+  transform: rotate(1deg);
+  filter: drop-shadow(0 3px 3px var(--shadow));
+  animation: phTagIn 0.4s cubic-bezier(0.34, 1.5, 0.64, 1);
+}
+@keyframes phTagIn { from { transform: translateY(8px) rotate(-6deg); opacity: 0; } }
+.ph-dots { display: flex; gap: 10px; align-items: center; pointer-events: auto; }
+.ph-dot {
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border-radius: 50%;
+  background: var(--cream);
+  filter: drop-shadow(0 2px 2px var(--shadow));
+}
+.ph-dot.is-on { width: 40px; border-radius: 10px; background: var(--accent, var(--red)); }
+.ph-dot:hover { transform: translateY(-2px); }
+.ph-hint { margin: 0; font: 18px 'Caveat', cursive; color: rgba(43, 26, 28, 0.6); }
+
+@media (max-width: 700px) {
+  .ph-arrow { width: 46px; height: 46px; font-size: 30px; }
+  .ph-arrow--left { left: 10px; }
+  .ph-arrow--right { right: 10px; }
+  .ph-ribbon { padding: 8px 40px 10px; }
+}

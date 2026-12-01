@@ -1,0 +1,75 @@
+/* Hand-drawn (Rough.js) building blocks + the site-wide sketch theme */
+
+/* ── sketchify: real borders hidden, Rough.js overlay drawn instead ── */
+.sk-on {
+  border-image: linear-gradient(transparent, transparent) 1 !important;
+}
+.sk-overlay {
+  position: absolute;
+  pointer-events: none;
+  overflow: visible;
+  z-index: 1;
+}
+
+/* hand-drawn look has no neon glows */
+.sketch-site *:not(.sk-keep-shadow) {
+  box-shadow: none !important;
+}
+
+/* flat 2D canvases / pictures traced by hand */
+.sk-wobble {
+  filter: url(#sk-wobble);
+}
+.sk-chalk-photo {
+  filter: url(#sk-chalk-photo) brightness(0.9) !important;
+}
+
+/* chalk dust over the whole site */
+.sketch-site::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+  pointer-events: none;
+  opacity: 0.07;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.sketch-frame {
+  position: relative;
+  display: block;
+}
+button.sketch-frame {
+  display: inline-block;
+  background: none;
+  border: none;
+  color: inherit;
+  font: inherit;
+  padding: 0;
+}
+.sketch-frame__svg {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+.sketch-frame__content {
+  position: relative;
+}
+
+/* Strokes start hidden and are drawn in once their svg is in view */
+.sketch-draw {
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+}
+.in-view .sketch-draw {
+  animation: sketchDraw 0.9s ease-out forwards;
+}
+@keyframes sketchDraw {
+  to { stroke-dashoffset: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sketch-draw { stroke-dashoffset: 0; }
+  .in-view .sketch-draw { animation: none; }
+}

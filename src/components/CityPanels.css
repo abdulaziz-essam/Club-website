@@ -15,7 +15,7 @@
   border: 1px solid rgba(255, 215, 0, 0.4);
   border-radius: 6px;
   color: #fff;
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Patrick Hand', sans-serif;
   font-size: 0.85rem;
   letter-spacing: 0.04em;
   pointer-events: none;
@@ -29,7 +29,7 @@
   border-radius: 4px;
   background: #FFD700;
   color: #111;
-  font-family: 'Russo One', sans-serif;
+  font-family: 'Permanent Marker', sans-serif;
   font-size: 0.95rem;
   box-shadow: 0 2px 0 #9c8200;
 }
@@ -46,7 +46,7 @@
   border: 1px solid rgba(206, 17, 38, 0.6);
   border-radius: 999px;
   color: #fff;
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Patrick Hand', sans-serif;
   font-size: 0.8rem;
   letter-spacing: 0.06em;
   cursor: pointer;
@@ -74,7 +74,7 @@
   -webkit-backdrop-filter: blur(18px);
   border-left: 1px solid rgba(206, 17, 38, 0.35);
   color: #fff;
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Patrick Hand', sans-serif;
   animation: cityPanelIn 0.32s cubic-bezier(0.25, 0.8, 0.3, 1);
 }
 @keyframes cityPanelIn { from { transform: translateX(40px); opacity: 0; } to { transform: none; opacity: 1; } }
@@ -95,7 +95,7 @@
   margin-bottom: 0.35rem;
 }
 .city-panel-title {
-  font-family: 'Russo One', sans-serif;
+  font-family: 'Permanent Marker', sans-serif;
   font-size: 1.55rem;
   line-height: 1.1;
   letter-spacing: 0.02em;
@@ -135,7 +135,7 @@
   padding: 0.9rem 1rem;
   border-radius: 3px;
   border: 1px solid #CE1126;
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Patrick Hand', sans-serif;
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.16em;
@@ -217,7 +217,7 @@
   border: 1px solid rgba(255, 255, 255, 0.16);
   background: rgba(255, 255, 255, 0.04);
   color: #fff;
-  font-family: 'Russo One', sans-serif;
+  font-family: 'Permanent Marker', sans-serif;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -245,18 +245,18 @@
 }
 .city-fixture-meta { display: flex; gap: 0.6rem; align-items: center; font-size: 0.64rem; letter-spacing: 0.14em; text-transform: uppercase; color: #c49a20; }
 .city-fixture-meta em { font-style: normal; color: rgba(255, 255, 255, 0.35); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 999px; padding: 0.1rem 0.5rem; }
-.city-fixture h3 { font-family: 'Russo One', sans-serif; font-size: 1rem; margin: 0.5rem 0 0.35rem; }
+.city-fixture h3 { font-family: 'Permanent Marker', sans-serif; font-size: 1rem; margin: 0.5rem 0 0.35rem; }
 .city-fixture p { font-size: 0.8rem; line-height: 1.6; color: rgba(255, 255, 255, 0.5); }
 .city-fixture-venue { margin-top: 0.6rem; font-size: 0.7rem; color: rgba(255, 255, 255, 0.35); }
 
 /* museum */
 .city-stats { display: flex; gap: 2rem; padding: 0.4rem 0 1.2rem; border-bottom: 1px solid rgba(206, 17, 38, 0.2); }
 .city-stats div { display: flex; flex-direction: column; }
-.city-stats strong { font-family: 'Russo One', sans-serif; font-size: 1.8rem; color: #CE1126; line-height: 1; }
+.city-stats strong { font-family: 'Permanent Marker', sans-serif; font-size: 1.8rem; color: #CE1126; line-height: 1; }
 .city-stats span { font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); margin-top: 0.3rem; }
 .city-timeline { list-style: none; margin-top: 1.2rem; display: flex; flex-direction: column; gap: 1.1rem; }
 .city-timeline li { display: grid; grid-template-columns: 3.4rem 1fr; gap: 0.8rem; }
-.city-timeline-year { font-family: 'Russo One', sans-serif; color: #c49a20; font-size: 0.95rem; }
+.city-timeline-year { font-family: 'Permanent Marker', sans-serif; color: #c49a20; font-size: 0.95rem; }
 .city-timeline h3 { font-size: 0.9rem; margin-bottom: 0.25rem; }
 .city-timeline p { font-size: 0.78rem; line-height: 1.6; color: rgba(255, 255, 255, 0.5); }
 
@@ -427,7 +427,7 @@
 .city-stand--on { border-color: #FFD700; background: rgba(255, 215, 0, 0.08); }
 .city-qty { display: flex; align-items: center; gap: 0.8rem; }
 .city-qty button { width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.25); background: transparent; color: #fff; font-size: 1.1rem; cursor: pointer; }
-.city-qty span { font-family: 'Russo One', sans-serif; font-size: 1.2rem; min-width: 1.5ch; text-align: center; }
+.city-qty span { font-family: 'Permanent Marker', sans-serif; font-size: 1.2rem; min-width: 1.5ch; text-align: center; }
 .city-qty strong { margin-left: auto; font-size: 1.1rem; }
 .city-pay { margin-top: 1rem; }
 
@@ -441,8 +441,8 @@
   box-shadow: 0 10px 30px rgba(206, 17, 38, 0.35);
 }
 .city-ticket--member { background: linear-gradient(135deg, #2a2a2e, #0e0e10); border: 1px solid #d4a72c; box-shadow: 0 10px 30px rgba(212, 167, 44, 0.25); }
-.city-ticket-head { display: flex; justify-content: space-between; font-family: 'Russo One', sans-serif; font-size: 0.66rem; letter-spacing: 0.2em; opacity: 0.85; }
-.city-ticket h3 { font-family: 'Russo One', sans-serif; font-size: 1.05rem; margin: 0.7rem 0 0.2rem; }
+.city-ticket-head { display: flex; justify-content: space-between; font-family: 'Permanent Marker', sans-serif; font-size: 0.66rem; letter-spacing: 0.2em; opacity: 0.85; }
+.city-ticket h3 { font-family: 'Permanent Marker', sans-serif; font-size: 1.05rem; margin: 0.7rem 0 0.2rem; }
 .city-ticket p { font-size: 0.75rem; opacity: 0.8; }
 .city-ticket-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-top: 0.8rem; padding-top: 0.8rem; border-top: 1px dashed rgba(255, 255, 255, 0.35); }
 .city-ticket-grid small { display: block; font-size: 0.58rem; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.7; }
@@ -491,7 +491,7 @@
   border: 2px solid var(--pin, #CE1126);
   background: rgba(10, 2, 8, 0.82);
   color: #fff;
-  font-family: 'Russo One', sans-serif;
+  font-family: 'Permanent Marker', sans-serif;
   font-size: 0.8rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -521,7 +521,7 @@
   background: var(--pin, #CE1126);
   font-size: 1rem;
 }
-.city-pin--small { font-family: 'DM Sans', sans-serif; font-size: 0.68rem; font-weight: 700; padding: 0.35rem 0.7rem; animation: none; }
+.city-pin--small { font-family: 'Patrick Hand', sans-serif; font-size: 0.68rem; font-weight: 700; padding: 0.35rem 0.7rem; animation: none; }
 .city-pin--on { background: var(--pin, #c99a2e); color: #111; }
 @keyframes cityPinBob { 0%, 100% { margin-top: 0; } 50% { margin-top: -6px; } }
 
@@ -534,7 +534,7 @@
   border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: 4px;
   color: #fff;
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Patrick Hand', sans-serif;
   font-size: 0.72rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -557,7 +557,7 @@
 
 /* exhibit window */
 .city-exhibit-img { width: 100%; border-radius: 6px; border: 3px solid #c99a2e; box-shadow: 0 8px 26px rgba(0, 0, 0, 0.5); display: block; }
-.city-exhibit-short { margin-top: 0.8rem; font-family: 'Russo One', sans-serif; font-size: 0.9rem; color: #e2b84a; }
+.city-exhibit-short { margin-top: 0.8rem; font-family: 'Permanent Marker', sans-serif; font-size: 0.9rem; color: #e2b84a; }
 .city-exhibit-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
 .city-exhibit-meta div { padding: 0.6rem 0.7rem; border-radius: 6px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.08); display: flex; flex-direction: column; gap: 0.15rem; }
 .city-exhibit-meta small { font-size: 0.58rem; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }

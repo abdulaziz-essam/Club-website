@@ -36,10 +36,10 @@ function signTexture(title, sub, color) {
   ctx.fillStyle = '#111215'; ctx.fillRect(0, 0, c.width, c.height)
   ctx.fillStyle = color; ctx.fillRect(0, c.height - 26, c.width, 26)
   ctx.fillStyle = '#d4a72c'; ctx.fillRect(56, 70, 10, 150)
-  ctx.font = "800 120px 'Russo One', 'Arial Black', sans-serif"
+  ctx.font = "800 120px 'Permanent Marker', 'Arial Black', sans-serif"
   ctx.fillStyle = '#ffffff'; ctx.textBaseline = 'middle'
   ctx.fillText(title.toUpperCase(), 96, 128)
-  ctx.font = "500 46px 'DM Sans', Arial, sans-serif"
+  ctx.font = "500 46px 'Patrick Hand', Arial, sans-serif"
   ctx.fillStyle = 'rgba(255,255,255,0.65)'
   ctx.fillText(sub, 100, 228)
   const t = new THREE.CanvasTexture(c)

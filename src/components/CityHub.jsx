@@ -25,6 +25,7 @@ import { buildMuseum, MUSEUM_HALL } from '../three/museumFit'
 import { KITS } from '../three/jersey'
 import { CHAPTERS } from '../data/chapters'
 import { ShopPanel, ArenaPanel, MuseumPanel, TicketsPanel, ExhibitPanel } from './CityPanels'
+import SketchEffect from '../sketch/SketchEffect'
 import './CityHub.css'
 
 const CITY_URL = '/falcon_city_compressed.glb'
@@ -346,6 +347,8 @@ export default function CityHub() {
             <Environment files={SKY_URL} background environmentIntensity={0.9} />
             <CityWorld view={view} onLoaded={handleLoaded} onPick={pick} onStorePin={openStorePin} onExhibit={openExhibit} />
           </Suspense>
+          {/* chalk everywhere, except inside the paper-craft museum */}
+          <SketchEffect enabled={view.mode !== 'museum'} />
         </Canvas>
       </div>
 

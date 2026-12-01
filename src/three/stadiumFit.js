@@ -127,7 +127,7 @@ function ledTexture() {
   ADS.forEach(([txt, bg, fg], i) => {
     ctx.fillStyle = bg; ctx.fillRect(i * seg, 0, seg, c.height)
     ctx.fillStyle = fg
-    ctx.font = "800 70px 'Russo One', 'Arial Black', sans-serif"
+    ctx.font = "800 70px 'Permanent Marker', 'Arial Black', sans-serif"
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
     ctx.fillText(txt, i * seg + seg / 2, c.height / 2 + 4)
   })

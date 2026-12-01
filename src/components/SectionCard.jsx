@@ -76,7 +76,7 @@ export default function SectionCard({ section, index, total, focusedIndex, onCli
       <div className="absolute bottom-0 left-0 right-0 px-4 pb-4 pt-8 bg-gradient-to-t from-black/65 to-transparent">
         <div
           className="text-white font-bold tracking-wide text-base leading-none mb-1"
-          style={{ fontFamily: "'Russo One', sans-serif" }}
+          style={{ fontFamily: "'Permanent Marker', sans-serif" }}
         >
           {section.label}
         </div>

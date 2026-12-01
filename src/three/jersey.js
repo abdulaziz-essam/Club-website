@@ -112,7 +112,7 @@ function rng(seed) {
   return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296)
 }
 
-function textAt(ctx, str, x, y, size, color, weight = 800, font = "'Russo One', 'Arial Black', sans-serif", spacing = 0) {
+function textAt(ctx, str, x, y, size, color, weight = 800, font = "'Permanent Marker', 'Arial Black', sans-serif", spacing = 0) {
   ctx.save()
   ctx.translate(x, y)
   ctx.scale(0.001, -0.001)            // draw text at 1000x size: tiny canvas fonts render badly
@@ -264,14 +264,14 @@ function drawKit(ctx, k, side, number = '10', player = 'VORTEX') {
   if (side === 'front') {
     crest(ctx, 0.118, 0.565, k)
     kitMaker(ctx, -0.118, 0.57, k.accent === '#ffffff' && k.base === '#f3f2ee' ? '#c8102e' : k.accent)
-    textAt(ctx, 'NOVA AIR', 0, 0.40, 0.078, k.text, 800, "'Russo One', 'Arial Black', sans-serif")
-    textAt(ctx, 'VORTEX FC', 0, 0.335, 0.022, k.text, 600, "'DM Sans', Arial, sans-serif", 2)
+    textAt(ctx, 'NOVA AIR', 0, 0.40, 0.078, k.text, 800, "'Permanent Marker', 'Arial Black', sans-serif")
+    textAt(ctx, 'VORTEX FC', 0, 0.335, 0.022, k.text, 600, "'Patrick Hand', Arial, sans-serif", 2)
   } else {
     textAt(ctx, player, 0, 0.585, 0.06, k.text, 800)
     ctx.save()
     // outlined number
     ctx.translate(0, 0.36); ctx.scale(0.001, -0.001)
-    ctx.font = "800 250px 'Russo One', 'Arial Black', sans-serif"
+    ctx.font = "800 250px 'Permanent Marker', 'Arial Black', sans-serif"
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
     ctx.lineWidth = 10; ctx.strokeStyle = k.trim === k.text ? 'rgba(0,0,0,0.35)' : k.trim
     ctx.strokeText(number, 0, 0)

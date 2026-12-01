@@ -11,7 +11,7 @@ export default function Navbar({ hint = 'Hover & Click to Explore' }) {
           style={{
             background: 'linear-gradient(135deg, #CE1126, #8B0000)',
             color: '#fff',
-            fontFamily: "'Russo One', sans-serif",
+            fontFamily: "'Permanent Marker', sans-serif",
             boxShadow: '0 0 18px rgba(206,17,38,0.45)',
           }}
         >
@@ -20,13 +20,13 @@ export default function Navbar({ hint = 'Hover & Click to Explore' }) {
         <div>
           <div
             className="text-white leading-none tracking-[0.22em]"
-            style={{ fontFamily: "'Russo One', sans-serif", fontSize: 17 }}
+            style={{ fontFamily: "'Permanent Marker', sans-serif", fontSize: 17 }}
           >
             VORTEX
           </div>
           <div
             className="text-[8px] tracking-[0.4em] uppercase mt-0.5"
-            style={{ color: 'rgba(206,17,38,0.75)', fontFamily: "'DM Sans', sans-serif" }}
+            style={{ color: 'rgba(206,17,38,0.75)', fontFamily: "'Patrick Hand', sans-serif" }}
           >
             Football Club · Est. 1994
           </div>
@@ -36,7 +36,7 @@ export default function Navbar({ hint = 'Hover & Click to Explore' }) {
       {/* Right hint */}
       <div
         className="text-[10px] tracking-[0.28em] uppercase"
-        style={{ color: 'rgba(255,255,255,0.22)', fontFamily: "'DM Sans', sans-serif" }}
+        style={{ color: 'rgba(255,255,255,0.22)', fontFamily: "'Patrick Hand', sans-serif" }}
       >
         {hint}
       </div>

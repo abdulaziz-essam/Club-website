@@ -350,7 +350,7 @@ function drawStatic(ctx, W, H) {
   ctx.textBaseline = 'alphabetic'
 
   const titleSize = Math.max(28, Math.min(72, W * 0.075))
-  ctx.font = `900 ${titleSize}px "Arial Black", "Impact", sans-serif`
+  ctx.font = `900 ${titleSize}px "Permanent Marker", cursive`
   ctx.letterSpacing = '0.12em'
   ctx.fillText('VORTEX FC', W * 0.5, H * 0.11)
 
@@ -373,7 +373,7 @@ function drawStatic(ctx, W, H) {
 
   // EST. 1994 subtitle
   const subSize = Math.max(10, Math.min(22, W * 0.022))
-  ctx.font      = `700 ${subSize}px "Arial", sans-serif`
+  ctx.font      = `700 ${subSize}px "Patrick Hand", cursive`
   ctx.fillStyle = RED
   ctx.shadowColor = RED
   ctx.shadowBlur  = 12
@@ -486,6 +486,7 @@ export default function FootballBackground() {
     <div className="absolute inset-0 z-0">
       <canvas
         ref={canvasRef}
+        className="sk-wobble"
         style={{ width: '100%', height: '100%', display: 'block' }}
       />
 

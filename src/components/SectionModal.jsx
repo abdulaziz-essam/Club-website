@@ -37,7 +37,7 @@ export default function SectionModal({ section, onClose }) {
 
         <h2
           className="text-[64px] leading-none mb-6"
-          style={{ fontFamily: "'Russo One',sans-serif", color: section.fg }}
+          style={{ fontFamily: "'Permanent Marker',sans-serif", color: section.fg }}
         >
           {section.label.toUpperCase()}
         </h2>
@@ -52,7 +52,7 @@ export default function SectionModal({ section, onClose }) {
         <div className="flex gap-3">
           <button
             className="flex items-center gap-2 px-8 py-3.5 rounded-sm text-[11px] tracking-[0.15em] uppercase font-semibold text-white transition-opacity hover:opacity-80"
-            style={{ background: section.fg, fontFamily: "'Russo One',sans-serif" }}
+            style={{ background: section.fg, fontFamily: "'Permanent Marker',sans-serif" }}
           >
             Enter <ArrowRight size={14} />
           </button>

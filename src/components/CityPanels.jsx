@@ -18,6 +18,7 @@ import * as THREE from 'three'
 import { KITS, shirtGeometries, shirtTextures, SHIRT_H } from '../three/jersey'
 import { CHAPTERS } from '../data/chapters'
 import { chapterImageURL } from '../three/museumFit'
+import SketchEffect from '../sketch/SketchEffect'
 import './CityPanels.css'
 
 /* ─── Shell ──────────────────────────────────────────────────── */
@@ -79,6 +80,7 @@ function ShirtViewer({ kit }) {
         <Suspense fallback={null}>
           <SpinningShirt kit={kit} drag={drag} />
         </Suspense>
+        <SketchEffect transparent tint={0.55} />
       </Canvas>
       <span className="city-shop-viewer-hint">Drag to turn</span>
     </div>

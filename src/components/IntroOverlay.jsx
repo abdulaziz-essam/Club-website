@@ -51,7 +51,7 @@ export default function IntroOverlay({ onDone }) {
       {/* Club badge line */}
       <div
         style={{
-          fontFamily: "'Russo One', sans-serif",
+          fontFamily: "'Permanent Marker', sans-serif",
           fontSize: 9,
           letterSpacing: '0.7em',
           color: 'rgba(206,17,38,0.55)',
@@ -68,7 +68,7 @@ export default function IntroOverlay({ onDone }) {
           <div
             className="text-white leading-none"
             style={{
-              fontFamily: "'Russo One', sans-serif",
+              fontFamily: "'Permanent Marker', sans-serif",
               fontSize: 'clamp(52px, 9vw, 110px)',
               letterSpacing: '-0.01em',
             }}
@@ -77,7 +77,7 @@ export default function IntroOverlay({ onDone }) {
           </div>
           <div
             style={{
-              fontFamily: "'Russo One', sans-serif",
+              fontFamily: "'Permanent Marker', sans-serif",
               fontSize: 'clamp(52px, 9vw, 110px)',
               letterSpacing: '-0.01em',
               WebkitTextStroke: '2px rgba(206,17,38,0.9)',
@@ -97,7 +97,7 @@ export default function IntroOverlay({ onDone }) {
             key={chantIndex}
             className="text-white leading-tight"
             style={{
-              fontFamily: "'Russo One', sans-serif",
+              fontFamily: "'Permanent Marker', sans-serif",
               fontSize: 'clamp(28px, 5vw, 62px)',
               letterSpacing: '0.04em',
               animation: 'chantPop 0.35s cubic-bezier(0.34,1.5,0.64,1) forwards',
@@ -123,7 +123,7 @@ export default function IntroOverlay({ onDone }) {
         <div key="shoot" className="text-center" style={{ animation: 'introFadeUp 0.4s ease forwards' }}>
           <div
             style={{
-              fontFamily: "'DM Sans', sans-serif",
+              fontFamily: "'Patrick Hand', sans-serif",
               fontSize: 11,
               letterSpacing: '0.5em',
               textTransform: 'uppercase',
@@ -136,7 +136,7 @@ export default function IntroOverlay({ onDone }) {
           <div
             className="text-white leading-none"
             style={{
-              fontFamily: "'Russo One', sans-serif",
+              fontFamily: "'Permanent Marker', sans-serif",
               fontSize: 'clamp(40px, 7vw, 88px)',
               letterSpacing: '0.02em',
               animation: 'shootPulse 0.6s ease infinite alternate',

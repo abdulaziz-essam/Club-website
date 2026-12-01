@@ -1,12 +1,18 @@
-@import url('https://fonts.googleapis.com/css2?family=Russo+One&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-russo: 'Russo One', sans-serif;
-  --font-dm: 'DM Sans', sans-serif;
+  --font-russo: 'Permanent Marker', sans-serif;
+  --font-dm: 'Patrick Hand', sans-serif;
 }
 
 * { cursor: none !important; }
+
+/* Hand-drawn site: handwriting everywhere. Patrick Hand has a small x-height,
+   so font-size-adjust evens out sizes between the hand fonts. */
+html {
+  font-family: 'Patrick Hand', cursive;
+  font-size-adjust: 0.52;
+}
 
 html, body, #root {
   width: 100%;
